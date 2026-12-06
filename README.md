@@ -65,7 +65,7 @@ Product strategy, automation and data integrity for ADEO's Global Catalog (~25M 
 
 - [Power BI: From Dashboard to Simulator](https://medium.com/adeo-tech/power-bi-from-dashboard-to-simulator-3b64982f60a5) — ADEO Tech, Medium
 - [Revolutionizing Marketplace Onboarding: An AI Pipeline with BigQuery & Gemini](https://medium.com/@mattia.mangia_79862/revolutionizing-marketplace-onboarding-an-ai-pipeline-with-bigquery-gemini-610d405a84c2) — Medium
-- Benchmarking a System One model vs Gemini for risky product classification — Medium
+- [One Question at a Time: Benchmarking a System One Model Against Gemini for Marketplace Compliance](https://medium.com/@mattia.mangia_79862/one-question-at-a-time-benchmarking-a-system-one-model-against-gemini-for-marketplace-compliance-05bab8c9b1f6?sk=3de65f350b05f97272bb7f34a281e6a0) — Medium (free link) · also on [my portfolio](https://mattiamangia.framer.website/work)
 
 ## Education
 
