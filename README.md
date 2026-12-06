@@ -13,7 +13,7 @@
 
 - **Role:** Global Catalog Product Manager – Process & Automation, ADEO (at ADEO since 2022)
 - **Focus:** marketplace catalog quality, seller onboarding, data products, applied AI (RAG, LLM classification, compliance)
-- **Key results:** +55% Product Data Score · seller time-to-onboard −40% in the first month and −70% after two years · tools used by 300+ employees · ADEO XP Award 2026
+- **Key results:** +55% Product Data Score · seller time-to-onboard −40% in the first month and −70% after two years · tools used by 300+ employees · ADEO XP Award 2026 (Collaborator XP)
 - **Stack:** Python, SQL, BigQuery, Google Cloud (Cloud Run, Vertex AI, Vision API), Gemini, RAG, Power BI, Looker Studio, Mirakl APIs, Kafka, Datadog
 - **Languages:** Italian (native), English (full professional), French (professional), Chinese (elementary)
 - **Looking for:** Product Manager / AI Product Manager roles, Milan, hybrid or remote
@@ -25,11 +25,11 @@
 **Global Catalog Product Manager – Process & Automation** · Jan 2026 – present
 Product strategy, automation and data integrity for ADEO's Global Catalog (~25M SKUs), across AI, engineering and business teams.
 
-- **Perfect Onboarding (data product):** discovery, requirements and rollout of simulator apps (Cloud Run) and analytics (Power BI, Looker Studio) for 5,000+ sellers. Seller time-to-onboard −40% in the first month and −70% after two years; +55% Product Data Score. Recognised with the ADEO XP Award 2026.
+- **Perfect Onboarding (data product):** discovery, requirements and rollout of simulator apps (Cloud Run) and analytics (Power BI, Looker Studio) for 5,000+ sellers. Seller time-to-onboard −40% in the first month and −70% after two years; +55% Product Data Score. Recognised with the ADEO XP Award 2026 (Collaborator XP).
 - **KEISS (AI safety & risk):** vision and delivery of a daily catalog safety platform across 6 countries (BigQuery, Vision API, Vertex AI) that auto-delists high-risk products, with alerts against accidental mass delistings. Speaker at ADEO x Decathlon DEV SUMMIT 2026.
 - **SEO Title Automation (Leroy Merlin):** turned a manual spreadsheet process into a rules + AI tool (BigQuery, Gemini) that generates SEO product titles compliant with marketplace and anti-greenwashing rules. Rolling out by business unit.
 - **CAT-Go (tool governance & AI assistant):** inventory, ownership and runbooks for 16 team tools, plus a RAG assistant the team uses for onboarding and incident response.
-- Selected to present an event-driven AI pipeline at the ADEO Dev Summit 2026, with Google and Kong.
+- Presented an event-driven AI pipeline at the ADEO x Decathlon Dev Summit 2026, alongside Google and Kong.
 
 **Global Catalog Manager** · Oct 2025 – Jan 2026
 **Technical Project Manager – Business Analyst** · Mar 2023 – Oct 2025
@@ -76,7 +76,7 @@ Product strategy, automation and data integrity for ADEO's Global Catalog (~25M 
 
 ## Awards
 
-- **ADEO XP Award 2026** — Perfect Onboarding project
+- **ADEO XP Award 2026, Collaborator XP** — Perfect Onboarding project
 - Honorable mention, THE CHALLENGE international architecture competition (top 10 of 800), 2021
 - Excellence Team Award, iCity workshop, Tongji University, 2020
 - Project winner, Regeneration of North Sichuan Road, Shanghai, 2018
