@@ -26,7 +26,7 @@
 Product strategy, automation and data integrity for ADEO's Global Catalog (~25M SKUs), across AI, engineering and business teams.
 
 - **Perfect Onboarding (data product):** discovery, requirements and rollout of simulator apps (Cloud Run) and analytics (Power BI, Looker Studio) for 5,000+ sellers. Seller time-to-onboard −40% in the first month and −70% after two years; +55% Product Data Score. Recognised with the ADEO XP Award 2026 (Collaborator XP).
-- **KEISS (AI safety & risk):** vision and delivery of a daily catalog safety platform across 6 countries (BigQuery, Vision API, Vertex AI) that auto-delists high-risk products, with alerts against accidental mass delistings. Speaker at ADEO x Decathlon DEV SUMMIT 2026.
+- **KEISS (AI safety & risk):** vision and delivery of a daily catalog safety platform across 6 countries (BigQuery, Vision API, Vertex AI) that auto-delists high-risk products, with alerts against accidental mass delistings. Manual extraction and checks −80% (est.), incident rate from 10% to 1%, ~10x cheaper than the alternative solution proposed. Speaker at ADEO x Decathlon DEV SUMMIT 2026.
 - **SEO Title Automation (Leroy Merlin):** turned a manual spreadsheet process into a rules + AI tool (BigQuery, Gemini) that generates SEO product titles compliant with marketplace and anti-greenwashing rules. Rolling out by business unit.
 - **CAT-Go (tool governance & AI assistant):** inventory, ownership and runbooks for 16 team tools, plus a RAG assistant the team uses for onboarding and incident response.
 - Presented an event-driven AI pipeline at the ADEO x Decathlon Dev Summit 2026, alongside Google and Kong.
@@ -49,9 +49,9 @@ Product strategy, automation and data integrity for ADEO's Global Catalog (~25M 
 
 ## Projects
 
-- **Product Data Score Simulator** (ADEO, 2024 –) — shows sellers which data fixes raise their score most; Power BI prototype evolved into a Cloud Run web app. 180 users in month 1, 300+ after two years; onboarding time −40% → −70%; +55% Product Data Score. [Case study](https://mattiamangia.framer.website/work/perfect-onboarding-product) · [article](https://mattiamangia.framer.website/blog/powerbi-simulator).
+- **Product Data Score Simulator** (ADEO, 2024 –) — shows sellers which data fixes raise their score most; Power BI prototype evolved into a Cloud Run web app. 180 users in month 1, 300+ after two years; onboarding time −40% → −70%; +55% Product Data Score (48% → 74%); manual analysis time −80%; seller NPS +7%; handled +70% monthly seller volume without extra operational overhead. [Case study](https://mattiamangia.framer.website/work/perfect-onboarding-product) · [article](https://mattiamangia.framer.website/blog/powerbi-simulator).
 - **Category Mismatch Analyzer** (ADEO, 2024 –) — compares master vs seller categories to find misplaced products (Python, BigQuery, Cloud Run). 200+ users; investigation time −70–82%.
-- **KEISS – AI Marketplace Compliance Engine** (ADEO, 2025 –) — keyword rules + AI classification to auto-reject risky products, with a monitoring watchdog. Daily runs across 6 countries. [Case study](https://mattiamangia.framer.website/work/keiss-marketplace-compliance).
+- **KEISS – AI Marketplace Compliance Engine** (ADEO, 2025 –) — keyword rules + AI classification to auto-reject risky products, with a monitoring watchdog. Daily runs across 6 countries; manual checks −80% (est.), incidents 10% → 1%, ~10x cost saving vs the proposed alternative. [Case study](https://mattiamangia.framer.website/work/keiss-marketplace-compliance).
 - **SEO Product Title Automation** (ADEO, 2026 –) — rules + AI pipeline replacing a manual spreadsheet process. Piloting with France and Spain.
 - **CAT-Go Knowledge Repository & AI Assistant** (ADEO, 2026 –) — one source of truth for the team's tools, with a RAG assistant. 16 tools covered; in daily use.
 
