@@ -26,7 +26,7 @@
 Product strategy, automation and data integrity for ADEO's Global Catalog (~25M SKUs), across AI, engineering and business teams.
 
 - **Perfect Onboarding (data product):** discovery, requirements and rollout of simulator apps (Cloud Run) and analytics (Power BI, Looker Studio) for 5,000+ sellers. Seller time-to-onboard −40% in the first month and −70% after two years; +55% Product Data Score. Recognised with the ADEO XP Award 2026.
-- **KEISS (AI safety & risk):** vision and delivery of a daily catalog safety platform across 6 countries (BigQuery, Vision API, Vertex AI) that auto-delists high-risk products, with alerts against accidental mass delistings.
+- **KEISS (AI safety & risk):** vision and delivery of a daily catalog safety platform across 6 countries (BigQuery, Vision API, Vertex AI) that auto-delists high-risk products, with alerts against accidental mass delistings. Speaker at ADEO x Decathlon DEV SUMMIT 2026.
 - **SEO Title Automation (Leroy Merlin):** turned a manual spreadsheet process into a rules + AI tool (BigQuery, Gemini) that generates SEO product titles compliant with marketplace and anti-greenwashing rules. Rolling out by business unit.
 - **CAT-Go (tool governance & AI assistant):** inventory, ownership and runbooks for 16 team tools, plus a RAG assistant the team uses for onboarding and incident response.
 - Selected to present an event-driven AI pipeline at the ADEO Dev Summit 2026, with Google and Kong.
