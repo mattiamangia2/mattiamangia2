@@ -49,7 +49,7 @@ Product strategy, automation and data integrity for ADEO's Global Catalog (~25M 
 
 ## Projects
 
-- **Product Data Score Simulator** (ADEO, 2024 –) — shows sellers which data fixes raise their score most; Power BI prototype evolved into a Cloud Run web app. 180 users in month 1, 300+ after two years; onboarding time −40% → −70%; +55% Product Data Score.
+- **Product Data Score Simulator** (ADEO, 2024 –) — shows sellers which data fixes raise their score most; Power BI prototype evolved into a Cloud Run web app. 180 users in month 1, 300+ after two years; onboarding time −40% → −70%; +55% Product Data Score. [Read the article](https://mattiamangia.framer.website/blog/powerbi-simulator).
 - **Category Mismatch Analyzer** (ADEO, 2024 –) — compares master vs seller categories to find misplaced products (Python, BigQuery, Cloud Run). 200+ users; investigation time −70–82%.
 - **KEISS – AI Marketplace Compliance Engine** (ADEO, 2025 –) — keyword rules + AI classification to auto-reject risky products, with a monitoring watchdog. Daily runs across 6 countries.
 - **SEO Product Title Automation** (ADEO, 2026 –) — rules + AI pipeline replacing a manual spreadsheet process. Piloting with France and Spain.
@@ -63,7 +63,7 @@ Product strategy, automation and data integrity for ADEO's Global Catalog (~25M 
 
 ## Writing
 
-- [Power BI: From Dashboard to Simulator](https://medium.com/adeo-tech/power-bi-from-dashboard-to-simulator-3b64982f60a5) — ADEO Tech, Medium
+- [Power BI: From Dashboard to Simulator](https://medium.com/adeo-tech/power-bi-from-dashboard-to-simulator-3b64982f60a5?sk=f4a191b0bfd84ae9971ffb988544f89a) — ADEO Tech, Medium (free link) · also on [my blog](https://mattiamangia.framer.website/blog/powerbi-simulator)
 - [Revolutionizing Marketplace Onboarding: An AI Pipeline with BigQuery & Gemini](https://medium.com/@mattia.mangia_79862/revolutionizing-marketplace-onboarding-an-ai-pipeline-with-bigquery-gemini-610d405a84c2) — Medium
 - [One Question at a Time: Benchmarking a System One Model Against Gemini for Marketplace Compliance](https://medium.com/@mattia.mangia_79862/one-question-at-a-time-benchmarking-a-system-one-model-against-gemini-for-marketplace-compliance-05bab8c9b1f6?sk=3de65f350b05f97272bb7f34a281e6a0) — Medium (free link) · also on [my blog](https://mattiamangia.framer.website/blog/jev-vs-gemini-system-one-benchmark)
 
