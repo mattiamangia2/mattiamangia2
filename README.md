@@ -1,6 +1,6 @@
 # Mattia Mangia — Product Manager, AI & Data Products · ADEO (Leroy Merlin)
 
-**Mattia Mangia** is a Product Manager and engineer based in Milan, Italy. He is **Global Catalog Product Manager – Process & Automation at ADEO** (Leroy Merlin group), where he builds AI and data products for a marketplace catalog of ~25M SKUs: seller onboarding, catalog quality and compliance automation. He has a background in building engineering and architecture (University of Pavia, Tongji University Shanghai) and earlier work in BIM, urban mobility data and robotics R&D.
+**Mattia Mangia** is a Product Manager and engineer based in Milan, Italy. He is **Global Catalog Product Manager – Process & Automation at ADEO** (Leroy Merlin group), where he builds AI and data products for a marketplace catalog of ~25M SKUs: seller onboarding, catalog quality and compliance automation. He has a background in building engineering and architecture (University of Pavia, Tongji University Shanghai, VUT Brno) and earlier work in BIM, urban mobility data and robotics R&D.
 
 - 🌐 Portfolio: https://mattiamangia.framer.website
 - 💼 LinkedIn: https://www.linkedin.com/in/mattia-mangia-9782b2183
