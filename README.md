@@ -15,6 +15,7 @@
 - **Focus:** marketplace catalog quality, seller onboarding, data products, applied AI (RAG, LLM classification, compliance)
 - **Key results:** +55% Product Data Score and +10% conversion rate · seller time-to-onboard −40% in the first month and −70% after two years · tools used by 300+ employees · ADEO XP Award 2026 (Collaborator XP)
 - **Stack:** Python, SQL, BigQuery, Google Cloud (Cloud Run, Vertex AI, Vision API), Gemini, RAG, Power BI, Looker Studio, Mirakl APIs, Kafka, Datadog
+- **Personal projects:** [Dayloop](https://mattiamangia.framer.website/dayloop) (habit tracker, web and Android), [snipplot](https://pypi.org/project/snipplot/) (Python chart library on PyPI) and others [below](#personal-projects)
 - **Languages:** Italian (native), English (full professional), French (basic), Chinese (elementary)
 - **Looking for:** Product Manager / AI Product Manager roles, Milan, hybrid or remote
 
@@ -55,10 +56,16 @@ Product strategy, automation and data integrity for ADEO's Global Catalog (~25M 
 - **SEO Product Title Automation** (ADEO, 2026 –) — rules + AI pipeline replacing a manual spreadsheet process. 250,000 titles generated, −87% time per batch. Piloting with France and Spain. [Case study](https://mattiamangia.framer.website/work/seo-title-automation).
 - **CAT-Go Knowledge Repository & AI Assistant** (ADEO, 2026 –) — one source of truth for the team's tools, with a RAG assistant. 16 tools covered; in daily use. [Case study](https://mattiamangia.framer.website/work/cat-go-knowledge-assistant).
 
-**Personal projects (open source):**
-- AetherPulse — hand-tracking piston matrix (Raspberry Pi, servo control)
-- [Self-sufficient IoT watering station](https://github.com/mattiamangia2/Self-sufficient-Watering-IoT-Station-for-Vertical-Garden) — hardware + software for a vertical garden
-- [ADV app](https://github.com/mattiamangia2/ADV_app) — billboard and mobility mapping for Milan
+### Personal projects
+
+- **Dayloop** (2026): free habit tracker that draws your day as a loop and your year as a circle. It works in the browser and as an Android app with six home screen widgets, with no account and no ads. Data stays on the device. [Case study](https://mattiamangia.framer.website/work/dayloop) · [open the app](https://mattiamangia2.github.io/dayloop/) · [code](https://github.com/mattiamangia2/dayloop).
+- **Week at a Glance** (2026): one board for the whole week, with to-dos, day plans, dinners and sorted screenshots. It works offline, next to Dayloop. [Open the app](https://mattiamangia2.github.io/dayloop/week/).
+- **snipplot** (2026): Python library that turns a table into a chart made of cut paper. It has seven chart types and saves SVG, PNG, GIF or MP4. Install it with `pip install "snipplot[image]"`. [PyPI](https://pypi.org/project/snipplot/) · [code](https://github.com/mattiamangia2/snipplot).
+- **Chinese Study** (2026): phone app to learn Chinese from my own lecture notes, with spaced repetition, stroke by stroke writing, and words and grammar up to HSK 3. It works offline. [Open the app](https://mattiamangia2.github.io/chinese-study/) · [code](https://github.com/mattiamangia2/chinese-study).
+- **Curly Brackets Lab** (2026): Instagram page with short videos on how famous charts were born, in the same cut paper style as snipplot. [Instagram](https://www.instagram.com/curlybrackets_lab/).
+- **AetherPulse** (2026): hand-tracking piston matrix (Raspberry Pi, servo control).
+- [Self-sufficient IoT watering station](https://github.com/mattiamangia2/Self-sufficient-Watering-IoT-Station-for-Vertical-Garden): hardware + software for a vertical garden
+- [ADV app](https://github.com/mattiamangia2/ADV_app): billboard and mobility mapping for Milan
 - [Intelligent product ingestion app](https://github.com/mattiamangia2/intelligent-product-ingestion-app) ([case study](https://mattiamangia.framer.website/work/ai-marketplace-ingestion-pipeline)) · [SQL formatter app](https://github.com/mattiamangia2/sql-formatter-app)
 
 ## Writing
@@ -95,4 +102,4 @@ Google Project Management · Google Data Analytics · Google Cybersecurity · Im
 - **Engineering & design:** BIM, AutoCAD, Revit, Rhino, 3D printing, IoT prototyping
 
 ---
-*Last updated: December 2026*
+*Last updated: January 2027*
